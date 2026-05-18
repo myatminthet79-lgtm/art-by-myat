@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Progress - Wedding Details | Art By Myat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"inverse-surface": "#e2e2e2", "on-error": "#690005", "inverse-on-surface": "#303030", "on-surface-variant": "#cfc4c5", "surface-container-high": "#2a2a2a", "outline-variant": "#4c4546", "secondary-container": "#7f2b02", "on-error-container": "#ffdad6", "on-primary": "#303030", "tertiary-container": "#000000", "secondary-fixed-dim": "#ffb599", "tertiary-fixed": "#e2e2e2", "on-secondary-container": "#ff9c75", "on-surface": "#e2e2e2", background: "#131313", "on-tertiary-fixed": "#1b1b1b", "surface-bright": "#393939", "surface-container": "#1f1f1f", "surface-container-lowest": "#0e0e0e", "tertiary-fixed-dim": "#c6c6c6", "surface-container-low": "#1b1b1b", "on-secondary-fixed-variant": "#7f2b02", "on-secondary-fixed": "#370e00", error: "#ffb4ab", "on-background": "#e2e2e2", "primary-container": "#000000", "on-primary-fixed-variant": "#474747", "on-tertiary-container": "#757575", "primary-fixed-dim": "#c6c6c6", "on-primary-container": "#757575", "on-primary-fixed": "#1b1b1b", "surface-variant": "#353535", secondary: "#ffb599", "surface-tint": "#c6c6c6", surface: "#131313", "error-container": "#93000a", "on-secondary": "#5a1c00", "on-tertiary": "#303030", "secondary-fixed": "#ffdbce", "on-tertiary-fixed-variant": "#474747", "inverse-primary": "#5e5e5e", "surface-container-highest": "#353535", primary: "#c6c6c6", outline: "#988e90", "surface-dim": "#131313", tertiary: "#c6c6c6", "primary-fixed": "#e2e2e2"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"margin-desktop": "80px", gutter: "24px", "margin-mobile": "24px", "section-gap": "120px", unit: "8px"}, fontFamily: {"headline-md": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "headline-sm": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], headline: ["Playfair Display"], display: ["Playfair Display"], body: ["Plus Jakarta Sans"], label: ["Plus Jakarta Sans"]}, fontSize: {"headline-md": ["32px", {lineHeight: "40px", fontWeight: "600"}], "label-md": ["14px", {lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "600"}], "display-lg-mobile": ["40px", {lineHeight: "48px", letterSpacing: "-0.01em", fontWeight: "700"}], "headline-sm": ["24px", {lineHeight: "32px", fontWeight: "500"}], "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], "display-lg": ["64px", {lineHeight: "72px", letterSpacing: "-0.02em", fontWeight: "700"}], "label-sm": ["12px", {lineHeight: "16px", fontWeight: "500"}]}}}};</script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col lg:flex-row relative">
+<!-- Top Navigation (Mobile Only for Booking Flow) -->
+<nav class="lg:hidden bg-surface-container-low/85 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/10 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] px-margin-mobile py-4 w-full flex justify-between items-center">
+<a class="font-headline-md text-headline-md text-primary tracking-tight" href="#">Art By Myat</a>
+<button aria-label="Close Booking" class="text-primary">
+<span class="material-symbols-outlined">close</span>
+</button>
+</nav>
+<!-- Side Navigation Shell (Desktop) -->
+<aside class="bg-surface h-screen w-64 fixed left-0 top-0 hidden lg:flex flex-col border-r border-outline-variant/20 p-6 gap-4 z-40">
+<div class="mb-8">
+<a class="font-headline-sm text-headline-sm text-primary tracking-tight" href="#">Art By Myat Logo</a>
+<div class="mt-8">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Booking Progress</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Step 2 of 5</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 flex-grow">
+<!-- Step 1: Personal Info (Completed/Inactive) -->
+<a class="flex items-center gap-3 p-3 text-on-surface-variant hover:bg-surface-container-high hover:bg-surface-container-low transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined fill-icon text-primary/60">check_circle</span>
+<span class="font-label-md text-label-md">Personal Info</span>
+</a>
+<!-- Step 2: Wedding Details (Active) -->
+<a class="flex items-center gap-3 p-3 bg-secondary-container text-on-secondary-container rounded-lg font-bold transition-all duration-200" href="#">
+<span class="material-symbols-outlined fill-icon">event</span>
+<span class="font-label-md text-label-md">Wedding Details</span>
+</a>
+<!-- Step 3: Packages (Inactive) -->
+<div class="flex items-center gap-3 p-3 text-on-surface-variant/50 rounded-lg cursor-not-allowed">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md text-label-md">Packages</span>
+</div>
+<!-- Step 4: Makeup Style (Inactive) -->
+<div class="flex items-center gap-3 p-3 text-on-surface-variant/50 rounded-lg cursor-not-allowed">
+<span class="material-symbols-outlined">brush</span>
+<span class="font-label-md text-label-md">Makeup Style</span>
+</div>
+<!-- Step 5: Review & Pay (Inactive) -->
+<div class="flex items-center gap-3 p-3 text-on-surface-variant/50 rounded-lg cursor-not-allowed">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label-md text-label-md">Review &amp; Pay</span>
+</div>
+</nav>
+<div class="mt-auto">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined">arrow_back</span>
+                Cancel Booking
+            </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 lg:ml-64 w-full flex flex-col">
+<div class="flex-1 w-full max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-24">
+<!-- Mobile Progress Header -->
+<div class="lg:hidden mb-8">
+<p class="font-label-sm text-label-sm text-primary tracking-widest uppercase mb-2">Step 2 of 5</p>
+<h1 class="font-headline-md text-headline-md text-on-surface">Wedding Details</h1>
+</div>
+<!-- Desktop Header -->
+<div class="hidden lg:block mb-12">
+<h1 class="font-display-lg text-display-lg text-on-surface">Wedding Details</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-4 max-w-2xl">Please provide the essential details for your special day to help us plan the perfect timeline and setup.</p>
+</div>
+<!-- Booking Form - Step 2 -->
+<form class="space-y-12">
+<!-- Section: Timeline -->
+<section class="space-y-6">
+<h2 class="font-headline-sm text-headline-sm text-on-surface border-b border-outline-variant/20 pb-2">Timeline</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Wedding Date -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface" for="wedding_date">Wedding Date (မင်္ဂလာပွဲရက်)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 font-body-md text-body-md text-on-surface transition-colors rounded-t-DEFAULT shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)]" id="wedding_date" name="wedding_date" type="date"/>
+<span class="material-symbols-outlined absolute right-4 top-3.5 text-on-surface-variant pointer-events-none">calendar_month</span>
+</div>
+</div>
+<!-- Makeup Start Time -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface" for="makeup_start">Makeup Start Time (ပြင်ဆင်စတင်ချိန်)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 font-body-md text-body-md text-on-surface transition-colors rounded-t-DEFAULT shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)]" id="makeup_start" name="makeup_start" type="time"/>
+<span class="material-symbols-outlined absolute right-4 top-3.5 text-on-surface-variant pointer-events-none">schedule</span>
+</div>
+</div>
+<!-- Ceremony Time -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface" for="ceremony_time">Ceremony Time (ပွဲစတင်ချိန်)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 font-body-md text-body-md text-on-surface transition-colors rounded-t-DEFAULT shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)]" id="ceremony_time" name="ceremony_time" type="time"/>
+<span class="material-symbols-outlined absolute right-4 top-3.5 text-on-surface-variant pointer-events-none">celebration</span>
+</div>
+</div>
+<!-- Finish Time -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface" for="finish_time">Finish Time (ပြင်ဆင်ပြီးချိန်)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 font-body-md text-body-md text-on-surface transition-colors rounded-t-DEFAULT shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)]" id="finish_time" name="finish_time" type="time"/>
+<span class="material-symbols-outlined absolute right-4 top-3.5 text-on-surface-variant pointer-events-none">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Location -->
+<section class="space-y-6">
+<h2 class="font-headline-sm text-headline-sm text-on-surface border-b border-outline-variant/20 pb-2">Preparation Location</h2>
+<div class="space-y-4">
+<label class="block font-label-md text-label-md text-on-surface mb-2">Select Location Type</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Option 1 -->
+<label class="relative flex cursor-pointer rounded-lg bg-surface-container-lowest p-4 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] hover:bg-surface-container-low transition-colors border border-transparent has-[:checked]:border-primary has-[:checked]:bg-surface-container-low">
+<input checked="" class="peer sr-only" name="location_type" type="radio" value="studio"/>
+<div class="flex flex-col gap-2 w-full">
+<span class="material-symbols-outlined text-primary text-2xl">storefront</span>
+<span class="font-label-md text-label-md text-on-surface">Art By Myat Studio</span>
+</div>
+<span class="absolute right-4 top-4 material-symbols-outlined text-primary opacity-0 peer-checked:opacity-100 transition-opacity">check_circle</span>
+</label>
+<!-- Option 2 -->
+<label class="relative flex cursor-pointer rounded-lg bg-surface-container-lowest p-4 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] hover:bg-surface-container-low transition-colors border border-transparent has-[:checked]:border-primary has-[:checked]:bg-surface-container-low">
+<input class="peer sr-only" name="location_type" type="radio" value="home"/>
+<div class="flex flex-col gap-2 w-full">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl peer-checked:text-primary transition-colors">home</span>
+<span class="font-label-md text-label-md text-on-surface">Home Service</span>
+</div>
+<span class="absolute right-4 top-4 material-symbols-outlined text-primary opacity-0 peer-checked:opacity-100 transition-opacity">check_circle</span>
+</label>
+<!-- Option 3 -->
+<label class="relative flex cursor-pointer rounded-lg bg-surface-container-lowest p-4 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] hover:bg-surface-container-low transition-colors border border-transparent has-[:checked]:border-primary has-[:checked]:bg-surface-container-low">
+<input class="peer sr-only" name="location_type" type="radio" value="hotel"/>
+<div class="flex flex-col gap-2 w-full">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl peer-checked:text-primary transition-colors">hotel</span>
+<span class="font-label-md text-label-md text-on-surface">Hotel Service</span>
+</div>
+<span class="absolute right-4 top-4 material-symbols-outlined text-primary opacity-0 peer-checked:opacity-100 transition-opacity">check_circle</span>
+</label>
+</div>
+</div>
+<div class="space-y-2 mt-6">
+<label class="block font-label-md text-label-md text-on-surface" for="address">Address / Location (လိပ်စာ)</label>
+<textarea class="w-full bg-surface-container-lowest border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 font-body-md text-body-md text-on-surface transition-colors rounded-t-DEFAULT shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] resize-none" id="address" name="address" placeholder="Enter full address for Home or Hotel service..." rows="3"></textarea>
+</div>
+</section>
+<!-- Section: Styling Details -->
+<section class="space-y-6">
+<h2 class="font-headline-sm text-headline-sm text-on-surface border-b border-outline-variant/20 pb-2">Styling Details</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Dress Details -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface" for="dress_style">Wedding Dress Color &amp; Style <br/> <span class="font-normal text-on-surface-variant text-sm">(ဝတ်စုံအရောင်နှင့် ပုံစံ)</span></label>
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 font-body-md text-body-md text-on-surface transition-colors rounded-t-DEFAULT shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)]" id="dress_style" name="dress_style" placeholder="e.g., Ivory White, Ball Gown" type="text"/>
+</div>
+<!-- Theme Details -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface" for="wedding_theme">Wedding Theme / Decoration Color <br/> <span class="font-normal text-on-surface-variant text-sm">(ပွဲ Theme / Decoration Color)</span></label>
+<input class="w-full bg-surface-container-lowest border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 font-body-md text-body-md text-on-surface transition-colors rounded-t-DEFAULT shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)]" id="wedding_theme" name="wedding_theme" placeholder="e.g., Blush Pink &amp; Gold, Rustic" type="text"/>
+</div>
+</div>
+</section>
+<!-- Form Actions -->
+<div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 border-t border-outline-variant/20">
+<button class="w-full sm:w-auto px-6 py-3 border border-outline-variant text-on-surface font-label-md text-label-md rounded hover:bg-surface-container-low transition-colors uppercase tracking-wider" type="button">
+                        Back
+                    </button>
+<button class="w-full sm:w-auto px-8 py-3 bg-gradient-to-r from-primary-container to-[#debfbf] text-on-primary-container font-label-md text-label-md rounded hover:opacity-90 transition-opacity uppercase tracking-wider shadow-sm" type="button">
+                        Continue to Packages
+                    </button>
+</div>
+</form>
+</div>
+</main>
+</body></html>

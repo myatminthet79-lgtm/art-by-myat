@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Progress - Packages | Art By Myat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"inverse-surface": "#e2e2e2", "on-error": "#690005", "inverse-on-surface": "#303030", "on-surface-variant": "#cfc4c5", "surface-container-high": "#2a2a2a", "outline-variant": "#4c4546", "secondary-container": "#7f2b02", "on-error-container": "#ffdad6", "on-primary": "#303030", "tertiary-container": "#000000", "secondary-fixed-dim": "#ffb599", "tertiary-fixed": "#e2e2e2", "on-secondary-container": "#ff9c75", "on-surface": "#e2e2e2", background: "#131313", "on-tertiary-fixed": "#1b1b1b", "surface-bright": "#393939", "surface-container": "#1f1f1f", "surface-container-lowest": "#0e0e0e", "tertiary-fixed-dim": "#c6c6c6", "surface-container-low": "#1b1b1b", "on-secondary-fixed-variant": "#7f2b02", "on-secondary-fixed": "#370e00", error: "#ffb4ab", "on-background": "#e2e2e2", "primary-container": "#000000", "on-primary-fixed-variant": "#474747", "on-tertiary-container": "#757575", "primary-fixed-dim": "#c6c6c6", "on-primary-container": "#757575", "on-primary-fixed": "#1b1b1b", "surface-variant": "#353535", secondary: "#ffb599", "surface-tint": "#c6c6c6", surface: "#131313", "error-container": "#93000a", "on-secondary": "#5a1c00", "on-tertiary": "#303030", "secondary-fixed": "#ffdbce", "on-tertiary-fixed-variant": "#474747", "inverse-primary": "#5e5e5e", "surface-container-highest": "#353535", primary: "#c6c6c6", outline: "#988e90", "surface-dim": "#131313", tertiary: "#c6c6c6", "primary-fixed": "#e2e2e2"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"margin-desktop": "80px", gutter: "24px", "margin-mobile": "24px", "section-gap": "120px", unit: "8px"}, fontFamily: {"headline-md": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "headline-sm": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], headline: ["Playfair Display"], display: ["Playfair Display"], body: ["Plus Jakarta Sans"], label: ["Plus Jakarta Sans"]}, fontSize: {"headline-md": ["32px", {lineHeight: "40px", fontWeight: "600"}], "label-md": ["14px", {lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "600"}], "display-lg-mobile": ["40px", {lineHeight: "48px", letterSpacing: "-0.01em", fontWeight: "700"}], "headline-sm": ["24px", {lineHeight: "32px", fontWeight: "500"}], "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], "display-lg": ["64px", {lineHeight: "72px", letterSpacing: "-0.02em", fontWeight: "700"}], "label-sm": ["12px", {lineHeight: "16px", fontWeight: "500"}]}}}};</script>
+</head>
+<body class="bg-background text-on-background antialiased font-body-md">
+<!-- TopNavBar for Mobile / Navigation Shell Fallback -->
+<header class="md:hidden bg-surface/85 backdrop-blur-md sticky top-0 full-width z-50 flex justify-between items-center px-margin-mobile py-4 w-full shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)]">
+<a class="font-headline-md text-headline-md text-primary tracking-tight" href="#">Art By Myat</a>
+<button class="text-primary p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</header>
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<nav class="h-screen w-64 fixed left-0 top-0 hidden lg:flex flex-col border-r border-outline-variant/20 bg-surface flex flex-col p-6 gap-4 z-40">
+<div class="mb-8">
+<a class="font-headline-sm text-headline-sm text-primary block mb-2" href="#">Art By Myat</a>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Booking Progress</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">Step 3 of 5</p>
+</div>
+<div class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-3 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg font-label-md text-label-md transition-all scale-95 hover:scale-100 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+                    Personal Info
+                </a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg font-label-md text-label-md transition-all scale-95 hover:scale-100 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+                    Wedding Details
+                </a>
+<a aria-current="page" class="flex items-center gap-3 p-3 bg-secondary-container text-on-secondary-container rounded-lg font-label-md text-label-md font-bold transition-all scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                    Packages
+                </a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg font-label-md text-label-md transition-all scale-95 hover:scale-100 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="brush">brush</span>
+                    Makeup Style
+                </a>
+<a class="flex items-center gap-3 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg font-label-md text-label-md transition-all scale-95 hover:scale-100 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+                    Review &amp; Pay
+                </a>
+</div>
+<div class="mt-auto">
+<a class="flex items-center gap-2 text-primary font-label-sm text-label-sm hover:underline" href="#">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+                    Back to Home
+                </a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 lg:ml-64 w-full">
+<div class="px-margin-mobile md:px-margin-desktop py-12 max-w-7xl mx-auto">
+<!-- Mobile Progress Indicator (Visible only on mobile/tablet) -->
+<div class="lg:hidden mb-8">
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Step 3 of 5</p>
+<div class="w-full bg-surface-container-high h-2 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary-container h-full w-[60%]"></div>
+</div>
+</div>
+<div class="mb-12">
+<h1 class="font-headline-md text-headline-md text-on-surface mb-4">Select  Package</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl"><b data-index-in-node="3" data-path-to-node="18,0">Note: On-location service ဖြစ်ပါက</b> မြို့တွင်း/မြို့ပြင် ခရီးစဉ်များအတွက် အိုးဝေခ၊ ကားခ သို့မဟုတ် ထပ်ဆောင်းခရီးစရိတ် (Extra Charges) သီးသန့် ရှိပါမည်။</p>
+</div>
+<!-- Packages Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Budget Gold -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] border border-outline-variant/10 flex flex-col hover:border-primary/30 transition-colors duration-300 relative overflow-hidden group cursor-pointer">
+<div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiPgo8cmVjdCB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmIiAvPgo8cGF0aCBkPSJNMCAwTDggOFpNOCAwTDAgOFoiIHN0cm9rZT0iI0M1QTA1OSIgc3Ryb2tlLW9wYWNpdHk9IjAuMDUiIHN0cm9rZS13aWR0aD0iMSIgLz4KPC9zdmc+')] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="relative z-10 flex-grow flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Budget Gold Package</h3>
+<div class="mb-6">
+<span class="font-headline-md text-headline-md text-primary">450,000 Ks</span>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Glam Makeup</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Fancy Bun</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Studio Only (စတူဒီယိုတွင်းသာ)</span>
+</li>
+</ul>
+<button class="w-full py-3 px-6 border border-primary text-on-surface font-label-md text-label-md rounded-lg hover:bg-primary-container/10 transition-colors uppercase tracking-wider">Select Package</button>
+</div>
+</div>
+<!-- Budget Premium -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] border border-outline-variant/10 flex flex-col hover:border-primary/30 transition-colors duration-300 relative overflow-hidden group cursor-pointer">
+<div class="relative z-10 flex-grow flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Budget Premium Package</h3>
+<div class="mb-6">
+<span class="font-headline-md text-headline-md text-primary">550,000 Ks</span>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Full Glam Makeup</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Fancy Bun</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Studio Only (စတူဒီယိုတွင်းသာ)</span>
+</li>
+</ul>
+<button class="w-full py-3 px-6 border border-primary text-on-surface font-label-md text-label-md rounded-lg hover:bg-primary-container/10 transition-colors uppercase tracking-wider">Select Package</button>
+</div>
+</div>
+<!-- VVIP Platinum - MOST POPULAR -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_15px_40px_-15px_rgba(197,160,89,0.1)] border-2 border-primary/50 flex flex-col relative overflow-hidden transform md:-translate-y-2 cursor-pointer">
+<div class="absolute top-0 right-0 bg-primary text-on-primary font-label-sm text-label-sm py-1 px-4 rounded-bl-lg uppercase tracking-wider font-bold">Most Popular</div>
+<div class="absolute inset-0 bg-gradient-to-b from-primary-container/5 to-transparent pointer-events-none"></div>
+<div class="relative z-10 flex-grow flex flex-col mt-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">VVIP Platinum Package</h3>
+<div class="mb-6">
+<span class="font-headline-md text-headline-md text-primary">650,000 Ks</span>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="stars">stars</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Full Glam Makeup</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="stars">stars</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Myanmar Hair Style</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="stars">stars</span>
+<span class="font-body-md text-body-md text-on-surface">Contact Lens</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="location_on">location_on</span>
+<span class="font-body-md text-body-md text-on-surface">On-location (အိမ်တိုင်ရာရောက်)</span>
+</li>
+</ul>
+<button class="w-full py-3 px-6 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary/90 transition-colors uppercase tracking-wider font-bold shadow-sm">Selected</button>
+</div>
+</div>
+<!-- VVIP Diamond -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] border border-outline-variant/10 flex flex-col hover:border-primary/30 transition-colors duration-300 cursor-pointer group">
+<div class="relative z-10 flex-grow flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">VVIP Diamond Package</h3>
+<div class="mb-6">
+<span class="font-headline-md text-headline-md text-primary">850,000 Ks</span>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="diamond">diamond</span>
+<span class="font-body-md text-body-md text-on-surface">Full Glam Makeup</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="diamond">diamond</span>
+<span class="font-body-md text-body-md text-on-surface">Myanmar Hair Style</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="visibility">visibility</span>
+<span class="font-body-md text-body-md text-on-surface">Contact Lens</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="location_on">location_on</span>
+<span class="font-body-md text-body-md text-on-surface">On-location</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="support_agent">support_agent</span>
+<span class="font-body-md text-body-md text-on-surface">Touch-up support </span>
+</li>
+</ul>
+<button class="w-full py-3 px-6 border border-primary text-on-surface font-label-md text-label-md rounded-lg hover:bg-primary-container/10 transition-colors uppercase tracking-wider group-hover:border-primary">Select Package</button>
+</div>
+</div>
+<!-- VVIP Luxury (Custom) -->
+<div class="bg-surface-container-low rounded-xl p-8 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] border border-outline-variant/10 flex flex-col col-span-1 md:col-span-2 lg:col-span-1 cursor-pointer">
+<div class="relative z-10 flex-grow flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">VVIP Luxury Package</h3>
+<div class="mb-6">
+<span class="font-headline-md text-headline-md text-primary font-medium">1500000 Ks</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 italic">For the ultimate, completely personalized bridal experience.</p>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="spa">spa</span>
+<span class="font-body-md text-body-md text-on-surface">Pre-Makeup </span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-body-md text-body-md text-on-surface">Full Glam &amp; Styling</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="flight_takeoff">flight_takeoff</span>
+<span class="font-body-md text-body-md text-on-surface">On-location  service</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5" data-icon="loyalty">loyalty</span>
+<span class="font-body-md text-body-md text-on-surface">Full  VIP Support</span>
+</li>
+</ul>
+<button class="w-full py-3 px-6 border border-on-surface-variant text-on-surface font-label-md text-label-md rounded-lg hover:bg-surface-variant transition-colors uppercase tracking-wider">Inquire Now</button>
+</div>
+</div>
+</div>
+<!-- Navigation Buttons -->
+<div class="mt-16 flex flex-col sm:flex-row justify-between items-center gap-4 pt-8 border-t border-outline-variant/20">
+<button class="w-full sm:w-auto px-8 py-3 text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors flex items-center justify-center gap-2 uppercase tracking-wider">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+                        Previous Step
+                    </button>
+<button class="w-full sm:w-auto px-10 py-4 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary/90 transition-colors flex items-center justify-center gap-2 uppercase tracking-wider font-bold shadow-md shadow-primary/20">
+                        Continue to Makeup Style
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</body></html>

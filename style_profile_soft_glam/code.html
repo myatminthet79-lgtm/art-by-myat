@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Soft Glam Profile - Art By Myat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#e2e2e2",
+                      "surface-dim": "#131313",
+                      "outline": "#988e90",
+                      "inverse-on-surface": "#303030",
+                      "surface-container-high": "#2a2a2a",
+                      "surface": "#131313",
+                      "on-error": "#690005",
+                      "primary": "#c6c6c6",
+                      "on-primary-container": "#757575",
+                      "surface-tint": "#c6c6c6",
+                      "on-primary-fixed": "#1b1b1b",
+                      "on-secondary-fixed-variant": "#7f2b02",
+                      "background": "#131313",
+                      "surface-container-low": "#1b1b1b",
+                      "surface-bright": "#393939",
+                      "on-tertiary-container": "#757575",
+                      "surface-variant": "#353535",
+                      "inverse-primary": "#5e5e5e",
+                      "on-tertiary": "#303030",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "surface-container": "#1f1f1f",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed": "#ffdbce",
+                      "secondary": "#ffb599",
+                      "on-tertiary-fixed": "#1b1b1b",
+                      "tertiary-container": "#000000",
+                      "error": "#ffb4ab",
+                      "on-surface-variant": "#cfc4c5",
+                      "on-surface": "#e2e2e2",
+                      "on-secondary-container": "#ff9c75",
+                      "outline-variant": "#4c4546",
+                      "surface-container-highest": "#353535",
+                      "primary-fixed": "#e2e2e2",
+                      "primary-container": "#000000",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-primary-fixed-variant": "#474747",
+                      "on-primary": "#303030",
+                      "error-container": "#93000a",
+                      "inverse-surface": "#e2e2e2",
+                      "secondary-fixed-dim": "#ffb599",
+                      "secondary-container": "#7f2b02",
+                      "on-secondary-fixed": "#370e00",
+                      "tertiary-fixed-dim": "#c6c6c6",
+                      "on-secondary": "#5a1c00",
+                      "tertiary": "#c6c6c6",
+                      "on-background": "#e2e2e2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.5rem",
+                      "sm": "0.25rem",
+                      "md": "0.75rem",
+                      "lg": "1rem",
+                      "xl": "1.5rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "margin-mobile": "24px",
+                    "section-gap": "120px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["Playfair Display", "serif"],
+                      "headline-md": ["Playfair Display", "serif"],
+                      "headline-sm": ["Playfair Display", "serif"],
+                      "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+                      "body-md": ["Plus Jakarta Sans", "sans-serif"],
+                      "label-md": ["Plus Jakarta Sans", "sans-serif"],
+                      "label-sm": ["Plus Jakarta Sans", "sans-serif"]
+              },
+              "fontSize": {
+                  "display-lg": ["64px", { lineHeight: "72px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                  "display-lg-mobile": ["40px", { lineHeight: "48px", letterSpacing: "-0.01em", fontWeight: "700" }],
+                  "headline-md": ["32px", { lineHeight: "40px", fontWeight: "600" }],
+                  "headline-sm": ["24px", { lineHeight: "32px", fontWeight: "500" }],
+                  "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                  "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                  "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "600" }],
+                  "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+      </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="bg-surface/85 backdrop-blur-md dark:bg-surface-container-low/85 docked full-width top-0 sticky border-b border-outline-variant/10 shadow-[0_10px_30px_-15px_rgba(197,160,89,0.04)] z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-7xl mx-auto">
+<div class="font-headline-md text-headline-md text-primary tracking-tight dark:text-primary-fixed-dim">
+                Art By Myat
+            </div>
+<!-- Desktop Nav -->
+<ul class="hidden md:flex gap-8 items-center font-label-md text-label-md">
+<li><a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-300" href="#">Portfolio</a></li>
+<li><a class="text-primary border-b border-primary font-label-md text-label-md hover:text-primary transition-colors duration-300 opacity-80 transition-all" href="#">Services</a></li>
+<li><a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-300" href="#">Testimonials</a></li>
+<li><a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-300" href="#">About</a></li>
+</ul>
+<button class="hidden md:block bg-secondary text-on-secondary px-6 py-3 rounded-full font-label-md uppercase tracking-wider hover:bg-secondary-fixed transition-colors">
+                Book Now
+            </button>
+<!-- Mobile Menu Icon (Placeholder) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-24">
+<!-- Back Button -->
+<a class="inline-flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors mb-12 font-label-md uppercase" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="arrow_back">arrow_back</span>
+            Back to Selection
+        </a>
+<!-- Header Section -->
+<div class="mb-16 md:w-2/3">
+<h1 class="font-headline-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Soft Glam Profile</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                A sophisticated blend of neutral tones, luminous skin, and refined elegance. The Soft Glam look enhances your natural features without overpowering them, creating a timeless, camera-ready finish perfect for any bridal setting.
+            </p>
+</div>
+<!-- Bento Grid Gallery & Details -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-gap">
+<!-- Hero Image (Spans 8 columns on desktop) -->
+<div class="md:col-span-8 h-[60vh] md:h-[80vh] rounded-xl overflow-hidden relative group shadow-[0_4px_24px_rgba(0,0,0,0.5)]">
+<img alt="A breathtaking bridal portrait showcasing the 'Soft Glam' makeup style. The model has luminous, glowing skin, subtly blended neutral eyeshadow, and a glossy nude lip. The lighting is soft and cinematic, highlighting her cheekbones against a pitch-black, minimalist background. The overall aesthetic is highly sophisticated, dark, and elegant, perfectly aligned with the Noir Edition style." class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<span class="inline-block bg-secondary/20 backdrop-blur-md border border-secondary/30 text-secondary px-3 py-1 rounded-sm font-label-sm uppercase tracking-widest mb-3">Signature Look</span>
+<h2 class="font-headline-md text-headline-md text-primary">Timeless Radiance</h2>
+</div>
+</div>
+<!-- Supporting Content & Thumbnails (Spans 4 columns) -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<!-- Breakdown Card -->
+<div class="bg-surface-container-low border border-outline-variant/20 rounded-xl p-8 shadow-[0_4px_12px_rgba(0,0,0,0.3)]">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome">auto_awesome</span>
+                        Look Breakdown
+                    </h3>
+<ul class="space-y-4 font-body-md text-on-surface-variant">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span>Blended neutral eyeshadow palettes</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span>Glossy, hydrated nude lips</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span>Matte yet luminous skin finish</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<span>Delicate, wispy false lashes</span>
+</li>
+</ul>
+</div>
+<!-- Artist Note Card -->
+<div class="bg-surface-container border-l-4 border-secondary p-8 rounded-r-xl relative overflow-hidden flex-grow flex flex-col justify-center">
+<div class="absolute -right-6 -top-6 opacity-5">
+<span class="material-symbols-outlined text-[120px] text-primary" data-icon="format_quote">format_quote</span>
+</div>
+<h4 class="font-label-md uppercase tracking-widest text-secondary mb-4">Artist's Note</h4>
+<p class="font-headline-sm text-xl text-primary italic leading-relaxed">
+                        "Soft Glam is our most requested look for a reason. It bridges the gap between everyday beauty and red-carpet drama, ensuring you look breathtaking in photos while still feeling entirely like yourself."
+                    </p>
+</div>
+</div>
+</div>
+<!-- Secondary Gallery Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+<div class="aspect-square rounded-lg overflow-hidden border border-outline-variant/10">
+<img class="w-full h-full object-cover filter brightness-75 hover:brightness-100 transition-all" data-alt="Close up shot of a bride's eye makeup showing delicately blended neutral tones and wispy false lashes. The skin around the eye is smooth and luminous. The background is completely black, isolating the detail of the makeup artistry. Warm, directed light emphasizes the texture and skill of the application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC52rQw2r6zgoFStLxnGJqxMIgDdr5tBWmp3aG6UYIqCrra2R8j7Do8fGIVtNmPJM-Cnn-QhKUzBPGxrCE9ZTv8NwipcEDQdSQgT8y6cx_CRciUjJL078DOc-Hdv0v1rir7ttcgHESX8Fj-7igmrXbOKPhrYTAR_iIWWDnBmlVwws45bJ5I-3CBZ3jaF-dTgcvBneu1UpPNmvnw0T_qUFZ0Sw19DQqT65rigqxJmn82B0eSiC_CD5-xoAHyY3ZBQ2MGeVETQL9di1Q"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden border border-outline-variant/10">
+<img class="w-full h-full object-cover filter brightness-75 hover:brightness-100 transition-all" data-alt="Profile view of a bride with soft glam makeup. Her cheekbones are subtly highlighted, and her lips feature a glossy nude finish. She is looking slightly downwards, conveying a sense of quiet elegance. The lighting is cinematic against a pitch-black studio background, creating deep, dramatic shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk0gRLavtz9Xx8EJ5NDqXt3rjPoZeJWnFupy2THu-omxq_1en1lp6K9JH8P4WIERbkOdOK1iRiyP4TUszv2vD46lJaNnICOYHMRQvQgg1j5JZ1S0Ym8fwjeiKmpWaYUuoH-NtEfNfjDPvwLwubcHdaZ0I5zQezDWPMi6gG0lziO28L_vhbhw6iWjthoWQ7XqUa31TNV9d-1g21fVNDY0LnA6CO9rlpP3OK5IFcO43INPOtImS6BgV4yKutsRAWXt2WgVvHQDd-x1M"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden border border-outline-variant/10 md:col-span-2 relative">
+<img class="w-full h-full object-cover filter brightness-50" data-alt="Wide, artistic shot of a bride getting her makeup touched up by an unseen artist's hands. The focus is on the flawless, matte yet luminous finish of her skin. The scene is lit with a warm, spotlight effect amidst a dark, moody environment, highlighting the precision and luxury of the service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs3UYYYoXYEVKU6PT95ns3HUcIjvCA1rTuAYYJRJIjNkjoDqllaF_xgKpZZ7TFSqUQGKVVvhb-NEW2lKEFPXc_QLtlElNNKmY8K0PyBMv-cSWl4ux6q71CLbDQst7lL5Ie7vgsbpf3mB4y0R7z4Ij4TbjGBB--djmREO0bgm8mK9lFsUpMZ9ktNcnWN17vn994SaGI4uEVjOH4Aba2Qmafdk2woQ2Cm3QiFQY9wFECa1LaDs8C0_HBaoP4mFH684rpVTbgyX1SC1U"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-full font-label-md uppercase tracking-wider hover:bg-secondary-fixed transition-colors pointer-events-auto shadow-lg shadow-secondary/20">
+                        Select This Look
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</body></html>
